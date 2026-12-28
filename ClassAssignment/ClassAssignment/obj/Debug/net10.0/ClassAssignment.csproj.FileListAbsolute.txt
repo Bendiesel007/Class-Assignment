@@ -1,0 +1,16 @@
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\bin\Debug\net10.0\ClassAssignment.exe
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\bin\Debug\net10.0\ClassAssignment.deps.json
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\bin\Debug\net10.0\ClassAssignment.runtimeconfig.json
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\bin\Debug\net10.0\ClassAssignment.runtimeconfig.dev.json
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\bin\Debug\net10.0\ClassAssignment.dll
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\bin\Debug\net10.0\ClassAssignment.pdb
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\obj\Debug\net10.0\ClassAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\obj\Debug\net10.0\ClassAssignment.AssemblyInfoInputs.cache
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\obj\Debug\net10.0\ClassAssignment.AssemblyInfo.cs
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\obj\Debug\net10.0\ClassAssignment.csproj.CoreCompileInputs.cache
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\obj\Debug\net10.0\ClassAssignment.dll
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\obj\Debug\net10.0\refint\ClassAssignment.dll
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\obj\Debug\net10.0\ClassAssignment.pdb
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\obj\Debug\net10.0\ClassAssignment.genruntimeconfig.cache
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\obj\Debug\net10.0\ref\ClassAssignment.dll
+C:\Users\BEN\Desktop\ClassAssignment\ClassAssignment\ClassAssignment\obj\Debug\net10.0\ClassAss.135075D3.Up2Date
